@@ -24,6 +24,11 @@ environment {
                 }
             }
         }
+    stage('clean verify') {
+    steps {
+        sh 'mvn clean verify'
+    }
+}
         stage('Archive') {
             steps {
                 archiveArtifacts artifacts: 'target/*.jar'
