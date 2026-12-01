@@ -43,15 +43,15 @@ pipeline {
         }
     }
 
-    post {
-        always {
-            recordIssues(
-                tools: [
-                    checkStyle(
-                        pattern: '**/checkstyle-result.xml'
-                    )
-                ]
-            )
-        }
+post {
+    always {
+        recordIssues(
+            tools: [
+                checkStyle(pattern: '**/checkstyle-result.xml'),
+                pmdParser(pattern: '**/pmd.xml'),
+                cpd(pattern: '**/cpd.xml')
+            ]
+        )
     }
+}
 }
