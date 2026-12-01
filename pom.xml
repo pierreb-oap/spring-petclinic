@@ -231,6 +231,22 @@
         </execution>
     </executions>
 </plugin>
+  <plugin>
+    <groupId>com.github.spotbugs</groupId>
+    <artifactId>spotbugs-maven-plugin</artifactId>
+    <version>4.9.8.1</version>
+
+    <executions>
+        <execution>
+            <id>spotbugs</id>
+            <phase>verify</phase>
+            <goals>
+                <goal>spotbugs</goal>
+            </goals>
+        </execution>
+    </executions>
+</plugin>
+      
       <plugin>
         <groupId>org.graalvm.buildtools</groupId>
         <artifactId>native-maven-plugin</artifactId>
