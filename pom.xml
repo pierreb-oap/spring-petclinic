@@ -217,6 +217,21 @@
         </executions>
       </plugin>
       <plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-pmd-plugin</artifactId>
+    <version>3.21.2</version>
+    <executions>
+        <execution>
+            <id>pmd-and-cpd</id>
+            <phase>verify</phase>
+            <goals>
+                <goal>pmd</goal>
+                <goal>cpd</goal>
+            </goals>
+        </execution>
+    </executions>
+</plugin>
+      <plugin>
         <groupId>org.graalvm.buildtools</groupId>
         <artifactId>native-maven-plugin</artifactId>
       </plugin>
